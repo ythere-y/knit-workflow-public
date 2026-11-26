@@ -26,3 +26,7 @@ local/
 __pycache__/
 .venv/
 .DS_Store
+!examples/design-sheet-01/design-sheet.png
+!examples/style-01/garment.png
+!examples/style-01/process-sheet.png
+!examples/vision-grid/contact-sheet.png

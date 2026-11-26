@@ -1,0 +1,14 @@
+{
+  "size": "M",
+  "measurement_unit": "cm",
+  "chest_width": 43.0,
+  "shoulder_width": 30.0,
+  "body_length": 48.0,
+  "shoulder_slope": 1.0,
+  "neck_width": 22.0,
+  "front_neck_depth": 12.5,
+  "back_neck_depth": 3.0,
+  "body_machine_gauge": 14,
+  "front": {"cast_on_needles": 249, "body_turns": 227},
+  "back": {"cast_on_needles": 240, "body_turns": 227}
+}

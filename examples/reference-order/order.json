@@ -1,0 +1,546 @@
+{
+  "gauge": "16针",
+  "machine_type": "2系统",
+  "body_gauge_st": 8.0,
+  "body_gauge_course": 6.8,
+  "rib_gauge_course": 7.0,
+  "yarns": [
+    "1条60支30羊毛",
+    "1条毛+1条40D丝"
+  ],
+  "measurements": {
+    "body_len": 63.5,
+    "shoulder_w": 40.0,
+    "chest_w": 53.0,
+    "armhole_slope": 22.5,
+    "shoulder_slope": 3.0,
+    "collar_w": 19.2,
+    "fcollar_depth": 9.0,
+    "bcollar_depth": 3.0,
+    "sleeve_len": 57.0,
+    "sleeve_w": 16.2,
+    "cuff_w": 9.5,
+    "hem_w": 45.5,
+    "rib_h": 6.5,
+    "cuff_rib_h": 6.5,
+    "collar_h": 5.5
+  },
+  "pieces": [
+    {
+      "piece_type": "Q",
+      "piece_name": "前幅",
+      "total_rows": 381,
+      "max_needles": 432,
+      "min_needles": 138,
+      "body_stitch": "四平",
+      "rib_stitch": "2x1",
+      "rib_rows": 46,
+      "sections": [
+        {
+          "name": "起口",
+          "rows": 1,
+          "start_needles": 432,
+          "end_needles": 432,
+          "stitch_type": "圆筒"
+        },
+        {
+          "name": "衫脚罗纹",
+          "rows": 46,
+          "start_needles": 432,
+          "end_needles": 432,
+          "stitch_type": "2x1"
+        },
+        {
+          "name": "大身平织",
+          "rows": 205,
+          "start_needles": 432,
+          "end_needles": 432,
+          "stitch_type": "四平"
+        },
+        {
+          "name": "铲针收针",
+          "rows": 0,
+          "start_needles": 432,
+          "end_needles": 370,
+          "stitch_type": "铲针",
+          "rules": [
+            {
+              "courses": 1,
+              "needles": -3,
+              "times": 1,
+              "edge_type": "铲针"
+            },
+            {
+              "courses": 1,
+              "needles": -2,
+              "times": 14,
+              "edge_type": "铲针"
+            }
+          ]
+        },
+        {
+          "name": "平织",
+          "rows": 7,
+          "start_needles": 370,
+          "end_needles": 370,
+          "stitch_type": "四平"
+        },
+        {
+          "name": "套针",
+          "rows": 1,
+          "start_needles": 370,
+          "end_needles": 346,
+          "stitch_type": "套针"
+        },
+        {
+          "name": "夹边收花",
+          "rows": 0,
+          "start_needles": 346,
+          "end_needles": 310,
+          "stitch_type": "收花",
+          "rules": [
+            {
+              "courses": 1,
+              "needles": -2,
+              "times": 8,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 1,
+              "needles": -1,
+              "times": 23,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 1.5,
+              "needles": -1,
+              "times": 8,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 3,
+              "needles": -1,
+              "times": 1,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 4,
+              "needles": -1,
+              "times": 1,
+              "edge_type": "无边"
+            }
+          ]
+        },
+        {
+          "name": "夹边平织",
+          "rows": 66,
+          "start_needles": 310,
+          "end_needles": 310,
+          "stitch_type": "四平"
+        },
+        {
+          "name": "平织",
+          "rows": 19,
+          "start_needles": 310,
+          "end_needles": 310,
+          "stitch_type": "四平"
+        },
+        {
+          "name": "肩部铲针",
+          "rows": 0,
+          "start_needles": 310,
+          "end_needles": 138,
+          "stitch_type": "铲针",
+          "rules": [
+            {
+              "courses": 1,
+              "needles": -4,
+              "times": 1,
+              "edge_type": "铲针"
+            },
+            {
+              "courses": 1,
+              "needles": -5,
+              "times": 6,
+              "edge_type": "铲针"
+            }
+          ]
+        },
+        {
+          "name": "谷波",
+          "rows": 1,
+          "start_needles": 138,
+          "end_needles": 138,
+          "stitch_type": "四平",
+          "description": "两边单肩各谷波1次"
+        },
+        {
+          "name": "结束平织",
+          "rows": 12,
+          "start_needles": 138,
+          "end_needles": 138,
+          "stitch_type": "四平"
+        },
+        {
+          "name": "过单面松",
+          "rows": 0.5,
+          "start_needles": 138,
+          "end_needles": 138,
+          "stitch_type": "四平"
+        }
+      ]
+    },
+    {
+      "piece_type": "H",
+      "piece_name": "后幅",
+      "total_rows": 390,
+      "max_needles": 417,
+      "min_needles": 137,
+      "body_stitch": "四平",
+      "rib_stitch": "2x1",
+      "rib_rows": 46,
+      "sections": [
+        {
+          "name": "后罗纹脚",
+          "rows": 46,
+          "start_needles": 417,
+          "end_needles": 417,
+          "stitch_type": "2x1"
+        },
+        {
+          "name": "大身平织",
+          "rows": 220,
+          "start_needles": 417,
+          "end_needles": 417,
+          "stitch_type": "四平"
+        },
+        {
+          "name": "套针",
+          "rows": 7,
+          "start_needles": 417,
+          "end_needles": 393,
+          "stitch_type": "套针"
+        },
+        {
+          "name": "平织",
+          "rows": 1,
+          "start_needles": 393,
+          "end_needles": 393,
+          "stitch_type": "四平"
+        },
+        {
+          "name": "夹边收花",
+          "rows": 0,
+          "start_needles": 393,
+          "end_needles": 309,
+          "stitch_type": "收花",
+          "rules": [
+            {
+              "courses": 1,
+              "needles": -2,
+              "times": 9,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 1,
+              "needles": -1,
+              "times": 4,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 1.5,
+              "needles": -1,
+              "times": 12,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 2,
+              "needles": -1,
+              "times": 5,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 3,
+              "needles": -1,
+              "times": 3,
+              "edge_type": "无边"
+            }
+          ]
+        },
+        {
+          "name": "夹边平织",
+          "rows": 66,
+          "start_needles": 309,
+          "end_needles": 309,
+          "stitch_type": "四平"
+        },
+        {
+          "name": "平织",
+          "rows": 27,
+          "start_needles": 309,
+          "end_needles": 309,
+          "stitch_type": "四平"
+        },
+        {
+          "name": "分边收领",
+          "rows": 0,
+          "start_needles": 309,
+          "end_needles": 137,
+          "stitch_type": "收领",
+          "description": "第七次收花中落91支分边收领"
+        },
+        {
+          "name": "收领肩部",
+          "rows": 20,
+          "start_needles": 137,
+          "end_needles": 137,
+          "stitch_type": "四平"
+        },
+        {
+          "name": "后领铲针",
+          "rows": 0,
+          "start_needles": 137,
+          "end_needles": 137,
+          "stitch_type": "铲针",
+          "rules": [
+            {
+              "courses": 1,
+              "needles": -4,
+              "times": 1,
+              "edge_type": "铲针"
+            },
+            {
+              "courses": 1,
+              "needles": -5,
+              "times": 6,
+              "edge_type": "铲针"
+            }
+          ]
+        },
+        {
+          "name": "后领减针",
+          "rows": 2,
+          "start_needles": 137,
+          "end_needles": 137,
+          "stitch_type": "四平",
+          "rules": [
+            {
+              "courses": 1,
+              "needles": -1,
+              "times": 3,
+              "edge_type": ""
+            },
+            {
+              "courses": 1,
+              "needles": -2,
+              "times": 10,
+              "edge_type": ""
+            }
+          ]
+        },
+        {
+          "name": "后领结束",
+          "rows": 1,
+          "start_needles": 137,
+          "end_needles": 137,
+          "stitch_type": "四平"
+        }
+      ]
+    },
+    {
+      "piece_type": "X",
+      "piece_name": "袖身",
+      "total_rows": 328,
+      "max_needles": 213,
+      "min_needles": 41,
+      "body_stitch": "四平",
+      "rib_stitch": "2x1",
+      "rib_rows": 46,
+      "sections": [
+        {
+          "name": "起口",
+          "rows": 1,
+          "start_needles": 213,
+          "end_needles": 213,
+          "stitch_type": "圆筒"
+        },
+        {
+          "name": "袖咀罗纹",
+          "rows": 46,
+          "start_needles": 213,
+          "end_needles": 213,
+          "stitch_type": "2x1"
+        },
+        {
+          "name": "平织",
+          "rows": 20,
+          "start_needles": 213,
+          "end_needles": 213,
+          "stitch_type": "四平"
+        },
+        {
+          "name": "加针段1",
+          "rows": 0,
+          "start_needles": 213,
+          "end_needles": 281,
+          "stitch_type": "加针",
+          "rules": [
+            {
+              "courses": 2,
+              "needles": 1,
+              "times": 6,
+              "edge_type": "",
+              "operation": "放针"
+            },
+            {
+              "courses": 1,
+              "needles": 1,
+              "times": 6,
+              "edge_type": "",
+              "operation": "放针"
+            }
+          ]
+        },
+        {
+          "name": "加针段2",
+          "rows": 0,
+          "start_needles": 281,
+          "end_needles": 309,
+          "stitch_type": "加针",
+          "rules": [
+            {
+              "courses": 8,
+              "needles": 1,
+              "times": 8,
+              "edge_type": "",
+              "operation": "放针"
+            },
+            {
+              "courses": 9,
+              "needles": 1,
+              "times": 14,
+              "edge_type": "",
+              "operation": "放针"
+            }
+          ]
+        },
+        {
+          "name": "平织",
+          "rows": 1,
+          "start_needles": 309,
+          "end_needles": 309,
+          "stitch_type": "四平"
+        },
+        {
+          "name": "袖山套针",
+          "rows": 0,
+          "start_needles": 309,
+          "end_needles": 285,
+          "stitch_type": "套针",
+          "description": "两边各套针12支"
+        },
+        {
+          "name": "袖山收花",
+          "rows": 0,
+          "start_needles": 285,
+          "end_needles": 77,
+          "stitch_type": "收花",
+          "rules": [
+            {
+              "courses": 1,
+              "needles": -2,
+              "times": 1,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 3,
+              "needles": -1,
+              "times": 1,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 2,
+              "needles": -1,
+              "times": 5,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 1.5,
+              "needles": -1,
+              "times": 28,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 1,
+              "needles": -1,
+              "times": 38,
+              "edge_type": "无边"
+            },
+            {
+              "courses": 2,
+              "needles": -2,
+              "times": 8,
+              "edge_type": "无边"
+            }
+          ]
+        },
+        {
+          "name": "袖顶铲针",
+          "rows": 0,
+          "start_needles": 77,
+          "end_needles": 41,
+          "stitch_type": "铲针",
+          "rules": [
+            {
+              "courses": 1,
+              "needles": -3,
+              "times": 6,
+              "edge_type": "铲针"
+            }
+          ]
+        },
+        {
+          "name": "中套针收领",
+          "rows": 0,
+          "start_needles": 41,
+          "end_needles": 41,
+          "stitch_type": "套针",
+          "description": "中套针42支分边收领"
+        }
+      ],
+      "special_notes": [
+        "60*3*49*3*60 抽针直上"
+      ]
+    },
+    {
+      "piece_type": "L",
+      "piece_name": "领贴",
+      "total_rows": 35,
+      "max_needles": 447,
+      "min_needles": 447,
+      "body_stitch": "2x1",
+      "rib_stitch": "2x1",
+      "rib_rows": 35,
+      "sections": [
+        {
+          "name": "起口圆筒",
+          "rows": 1.5,
+          "start_needles": 447,
+          "end_needles": 447,
+          "stitch_type": "圆筒"
+        },
+        {
+          "name": "编织领贴",
+          "rows": 35,
+          "start_needles": 447,
+          "end_needles": 447,
+          "stitch_type": "2x1",
+          "description": "净毛过面单边半转 + 35转2x1"
+        }
+      ],
+      "special_notes": [
+        "记号: 18*97*44*97*18*168"
+      ]
+    }
+  ]
+}
