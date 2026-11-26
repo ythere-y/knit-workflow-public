@@ -1,0 +1,18 @@
+year,title,task,source_type,source_url
+2025,Research on Density Peak Clustering Color-Separation Algorithm Based on SOM Neural Network,A颜色,期刊论文,https://doi.org/10.1109/ACCESS.2025.3526233
+2024,Fast Automatic Fuzzy C-Means Knitting Pattern Color-Separation Algorithm Based on Superpixels,A颜色,期刊论文,https://doi.org/10.3390/s24010281
+2026,An Adaptive Extraction Method for Knitted Patterns Based on Bayesian-Optimized Bilateral Filtering,A颜色,期刊论文,https://doi.org/10.3390/app16052526
+2025,Enhancing low-frequency stitch code generation for knitted fabrics: an LFSCG-E-Net approach,B组织,期刊论文,https://doi.org/10.1007/s00371-025-03846-4
+2026,KnitStructNet: A Structure-Aware Dual-Scale Framework for Stitch-Level Segmentation on Physically Captured Knitted Fabrics,B组织,期刊论文,https://doi.org/10.1109/ACCESS.2026.3668326
+2025,Knitting Robots: A Deep Learning Approach for Reverse-Engineering Fabric Patterns,B组织,期刊论文,https://arxiv.org/html/2504.14007v1
+2019,Inverse Procedural Modeling of Knitwear,B几何,会议论文,https://jonathank.de/research/paper/Trunz2019_procedural_knitwear.pdf
+2025,Application of Deep Learning for Fabric Structure Recognition in Computer-Aided Sweater Design,B分类检索,期刊论文,https://doi.org/10.14733/cadaps.2025.203-216
+2018,Knitted fabric structure recognition based on deep learning,B分类,期刊论文,https://doi.org/10.1080/00405000.2017.1422309
+2024,基于轻量化卷积神经网络的纬编针织物组织结构分类,B分类,题录线索,https://www.fzxb.org.cn/CN/10.13475/j.fzxb.20220902201
+2024,An Improved Neural Network Model Based on DenseNet for Fabric Texture Recognition,B分类,期刊论文,https://doi.org/10.3390/s24237758
+2025,From pixels to knitted fabrics: A multialgorithm error diffusion system for knitting design,A颜色,期刊论文,https://doi.org/10.1177/00405175251380810
+2021,Knit Sketching: from Cut & Sew Patterns to Machine-Knit Garments,C形状工艺,期刊论文,https://knitsketching.csail.mit.edu/
+2019,Knitpicking Textures: Programming and Modifying Complex Knitted Textures for Machine and Hand Knitting,BC数据与编程,会议论文,https://doi.org/10.1145/3332165.3347886
+2025,基于深度学习的针织花样色码生成优化方法和装置,B组织,专利,https://patents.google.com/patent/CN118823155B/zh
+2018,一种豫锦针织品的制作方法,A颜色及CAD衔接,专利,https://patents.google.com/patent/CN105568528B/zh
+2022,切展纸样转化为下数工艺软件中所需的产品幅片的转化方法及毛衫针织设备,C形状工艺,专利,https://patents.google.com/patent/CN108629071B/zh
